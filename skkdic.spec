@@ -4,11 +4,11 @@
 Name:      skkdic
 Summary:   SKK Dictionaries for Japanese
 Version:   %{version}
-Release:	2
+Release:	3
 Group:     System/Internationalization
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 License:   GPL
-URL:       https://openlab.ring.gr.jp/skk/
+URL:       http://openlab.ring.gr.jp/skk/
 
 # Use this file:
 # http://openlab.jp/skk/skk/dic/SKK-JISYO.L 
